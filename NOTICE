@@ -1,0 +1,22 @@
+VieNeu-TTS
+Copyright 2025-2026 Pham Nguyen Ngoc Bao
+
+This product includes software and models developed by
+Pham Nguyen Ngoc Bao (https://github.com/pnnbao97/VieNeu-TTS).
+
+----------------------------------------------------------------------
+Newway to Read (N2R) - gói giọng Nano v2.0.0
+
+Nguồn, tác giả, giấy phép:
+- VieNeu-TTS-v3-Nano, tác giả Pham Nguyen Ngoc Bao, Apache License 2.0
+  https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano
+  https://github.com/pnnbao97/VieNeu-TTS
+- sea-g2p (g2p/sea_g2p.bin), cùng tác giả, Apache License 2.0
+  https://github.com/pnnbao97/sea-g2p
+
+Đã thay đổi so với bản gốc:
+- Một số tệp ONNX được lượng tử hoá int8 để nhẹ hơn (xem nano/.int8).
+- nano/voices.json và nano/voices.bin gộp 30 giọng: 11 giọng có sẵn của
+  v3 Nano và 19 giọng chuyển sang từ v3 Turbo của cùng tác giả.
+
+Toàn văn giấy phép ở tệp LICENSE. Tác giả gốc không bảo trợ cho N2R.
